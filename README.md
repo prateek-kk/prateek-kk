@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there 👋 I'm Prateek Singh
 
-<!--
-**prateek-kk/prateek-kk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 2nd Year CSE (AI) Student
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🤖 Interested in Machine Learning, AI, and Software Development
+
+
+## 🛠️ Tech Stack
+
+* Languages: Python, SQL
+* ML & Data Science: Pandas, NumPy, Scikit-learn
+* Tools: Git, GitHub, VS Code, Jupyter Notebook
+
+## 📫 Connect With Me
+
+* GitHub: https://github.com/prateek-kk
+
+⚡ Fun Fact: I can debug for hours but still forget a semicolon
+
+
